@@ -1,0 +1,15 @@
+# Default initial positions for ur10e_ability_hand's ros2_control fake system
+
+initial_positions:
+  elbow_joint: 0
+  index_q1: 0
+  middle_q1: 0
+  pinky_q1: 0
+  ring_q1: 0
+  shoulder_lift_joint: 0
+  shoulder_pan_joint: 0
+  thumb_q1: 0
+  thumb_q2: 0
+  wrist_1_joint: 0
+  wrist_2_joint: 0
+  wrist_3_joint: 0

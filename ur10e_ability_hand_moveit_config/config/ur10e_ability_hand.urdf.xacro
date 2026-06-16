@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="ur10e_ability_hand">
+    <xacro:arg name="initial_positions_file" default="$(find ur10e_ability_hand_moveit_config)/config/initial_positions.yaml" />
+
+    <!-- Import ur10e_ability_hand urdf file -->
+    <xacro:include filename="$(find ur10e_ability_hand_description)/urdf/manipulator.urdf.xacro" />
+
+    <!-- Import control_xacro -->
+    <xacro:include filename="ur10e_ability_hand.ros2_control.xacro" />
+
+
+    <xacro:ur10e_ability_hand_ros2_control name="FakeSystem" initial_positions_file="$(arg initial_positions_file)"/>
+
+</robot>

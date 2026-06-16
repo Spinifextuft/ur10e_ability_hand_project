@@ -1,10 +1,18 @@
 # Symulacja ramienia UR10e z dłonią robotyczną PSYONIC Ability Hand w zadaniu manipulacji szczypcami
 
-<div align="center">
-  <video src="ur10e_ability_hand_description/videos/trajectory_pov1.mp4" width="1000" controls></video>
-  <br>
-  <video src="ur10e_ability_hand_description/videos/trajectory_pov2.mp4" width="1000" controls></video>
-</div>
+
+
+
+https://github.com/user-attachments/assets/7332069f-00b3-4525-b89d-a8da331a0cd1
+
+
+
+https://github.com/user-attachments/assets/622b3bb7-d361-4dc0-a8a2-546d0e274d1b
+
+
+
+
+
 
 ## Opis Projektu
 Projekt przedstawia integrację sześcioosiowego ramienia robotycznego Universal Robots UR10e z wielopalcową dłonią Psyonic Ability Hand. Całość jest symulowana w środowisku NVIDIA Isaac Sim i sterowana przy użyciu frameworka ROS 2 oraz MoveIt 2. 
@@ -89,8 +97,5 @@ ros2 launch ur10e_ability_hand_moveit_config headless_control.launch.py
 ros2 launch ur10e_ability_hand_description trajectory_control.launch.py
 
 ```
-
-```
-
 
 
